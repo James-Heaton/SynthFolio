@@ -113,7 +113,7 @@ export const EditUserForm = () => {
         <fieldset>
           <div>
             <div>
-              <label>Profile Picture Url</label>
+              <label>Profile Picture URL (optional)</label>
             </div>
 
             <input
@@ -135,6 +135,7 @@ export const EditUserForm = () => {
 
             <textarea
               type="text"
+              required
               value={user.bio || ""}
               onChange={(event) => {
                 const copy = { ...user };
@@ -213,7 +214,7 @@ export const CreateUserForm = ({ setIsLoggedIn }) => {
     createNewUser(newUserToSubmit).then((createdUser) => {
       localStorage.setItem("user", JSON.stringify({ id: createdUser.id }));
       setIsLoggedIn(true);
-      navigate("/");
+      navigate("/home");
     });
   };
 
@@ -288,7 +289,7 @@ export const CreateUserForm = ({ setIsLoggedIn }) => {
           <fieldset>
             <div>
               <div>
-                <label>Profile Picture Url</label>
+                <label>Profile Picture URL (optional)</label>
               </div>
 
               <input
@@ -311,6 +312,7 @@ export const CreateUserForm = ({ setIsLoggedIn }) => {
 
               <textarea
                 type="text"
+                required
                 value={newUser.bio}
                 placeholder="Tell us about yourself!"
                 onChange={(event) => {
@@ -332,6 +334,7 @@ export const CreateUserForm = ({ setIsLoggedIn }) => {
                 if (
                   newUser.name &&
                   newUser.email &&
+                  newUser.bio &&
                   isValidEmail(newUser.email)
                 ) {
                   // window.alert("Changes Saved");
@@ -340,7 +343,7 @@ export const CreateUserForm = ({ setIsLoggedIn }) => {
                   //               window.alert(
                   //                 `Name and email required.
                   // Email must be a valid email address.`);
-                  showToast(`Name and valid email address required.`, "error");
+                  showToast(`Must complete form!`, "error");
                 }
               }}
             >

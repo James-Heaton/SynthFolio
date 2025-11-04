@@ -80,7 +80,7 @@ export const CreateSynthForm = () => {
         <fieldset>
           <div>
             <div>
-              <label>Name : </label>
+              <label>Name  </label>
             </div>
             <input
               type="text"
@@ -99,7 +99,7 @@ export const CreateSynthForm = () => {
           <div>
             <div>
               <label htmlFor="characteristic-select">
-                Notable Characteristic :
+                Notable Characteristic 
               </label>
             </div>
 
@@ -122,7 +122,7 @@ export const CreateSynthForm = () => {
         <fieldset>
           <div>
             <div>
-              <label>Featured In : </label>
+              <label>Featured In  </label>
             </div>
 
             <input
@@ -141,7 +141,7 @@ export const CreateSynthForm = () => {
         <fieldset>
           <div>
             <div>
-              <label>Synth Image URL : </label>
+              <label>Synth Image URL (optional) </label>
             </div>
 
             <input
@@ -159,7 +159,7 @@ export const CreateSynthForm = () => {
         <fieldset>
           <div>
             <div>
-              <label>Description : </label>
+              <label>Description  </label>
             </div>
 
             <textarea

@@ -99,7 +99,7 @@
       "name": "Juan Friend",
       "bio": "UPS driver specializing in historically significant hair deliveries.",
       "email": "jfriend@nss.com",
-      "imgUrl": "https://about.ups.com/content/dam/upsstories/images/our-company/great-employer/ups-has-unmatched-safety-culture/1023-960-COH.jpg",
+      "imgUrl": "https://i.insider.com/64e8f407bc26b40019902860?width=700",
       "password": "SynthFolioPassword"
     },
     {
@@ -155,7 +155,7 @@
       "name": "Otis King",
       "bio": "King of R&B. My new single “Triple Check” is available at record stores nationwide.",
       "email": "oking@nss.com",
-      "imgUrl": "https://static01.nyt.com/images/2021/04/30/obituaries/24Oscher/merlin_186722856_3636af9d-9526-4e77-8858-d8e629d25171-mediumSquareAt3X.jpg",
+      "imgUrl": "https://static.wixstatic.com/media/d38c39_6d1135c70d974e03ab31cadddb46c80b~mv2.jpg/v1/fill/w_1215,h_1215,al_c,q_85/JohnPrimer_PCMarilynStringer_edited.jpg",
       "password": "SynthFolioPassword"
     },
     {
@@ -196,14 +196,14 @@
       "bio": "I specialize in viscous liquid distribution and have strong opinions about consistency.",
       "email": "ngloop@nss.com",
       "password": "SynthFolioPassword",
-      "imgUrl": "https://randomuser.me/api/portraits/women/48.jpg"
+      "imgUrl": "https://randomuser.me/api/portraits/women/52.jpg"
     },
     {
       "id": 27,
-      "name": "Smiley Lynch",
+      "name": "Smiley Finch",
       "bio": "I maintain a positive attitude even in the most challenging customer service situations.",
       "email": "slynch@nss.com",
-      "imgUrl": "https://randomuser.me/api/portraits/women/56.jpg",
+      "imgUrl": "https://randomuser.me/api/portraits/women/90.jpg",
       "password": "SynthFolioPassword"
     },
     {
@@ -245,6 +245,14 @@
       "email": "miso@gmail.com",
       "password": "1234",
       "imgUrl": "https://i.pinimg.com/736x/be/e6/e6/bee6e605c51ef4c40c86082b7e2a8043.jpg"
+    },
+    {
+      "id": 33,
+      "name": "Jimmy Heat",
+      "bio": "I like synths",
+      "email": "email@nss.com",
+      "password": "supersecretpassword",
+      "imgUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTv0dNGYlR6d9iEhyPpf51uu1yxAS3Wsv8OnQ&s"
     }
   ],
   "synths": [
@@ -449,16 +457,6 @@
       "trackExample": "“Collider” by Noisia"
     },
     {
-      "id": 21,
-      "name": "Meowsic BX1025",
-      "userId": 11,
-      "characteristicId": 2,
-      "description": "The flagship cat-themed keyboard! Rivaled by none.",
-      "yearMade": 2025,
-      "imgUrl": "https://m.media-amazon.com/images/I/619qtTKWlHL.jpg",
-      "trackExample": "\"Meow Mix Theme\" by Tom and The Jerries\""
-    },
-    {
       "name": "Super Box",
       "userId": 32,
       "characteristicId": 6,
@@ -467,6 +465,16 @@
       "imgUrl": "https://media.sweetwater.com/m/products/image/bcf3365655sVDX7zhmyjOIuWQryhGVg3icVSDmR3.jpg?quality=82&width=750&ha=bcf33656557653e8",
       "trackExample": "\"Magic Box\" by Miso The Dog",
       "id": 22
+    },
+    {
+      "id": 23,
+      "name": "Meowsic BX1025",
+      "userId": 33,
+      "characteristicId": 2,
+      "description": "The best cat-themed keyboard! Rivaled by none.",
+      "yearMade": 2025,
+      "imgUrl": "https://m.media-amazon.com/images/I/619qtTKWlHL.jpg",
+      "trackExample": "\"Meow Mix Theme\" by Tom and The Jerries"
     }
   ],
   "characteristics": [
@@ -1333,11 +1341,6 @@
     },
     {
       "userId": 11,
-      "synthId": 19,
-      "id": 170
-    },
-    {
-      "userId": 11,
       "synthId": 8,
       "id": 171
     },
@@ -1363,33 +1366,13 @@
     },
     {
       "userId": 11,
-      "synthId": 15,
-      "id": 179
-    },
-    {
-      "userId": "11",
       "synthId": 2,
       "id": 181
     },
     {
       "userId": 11,
-      "synthId": 20,
-      "id": 183
-    },
-    {
-      "userId": 11,
       "synthId": 1,
       "id": 184
-    },
-    {
-      "userId": 11,
-      "synthId": 18,
-      "id": 185
-    },
-    {
-      "userId": 32,
-      "synthId": 21,
-      "id": 186
     },
     {
       "userId": 32,
@@ -1415,6 +1398,86 @@
       "userId": 32,
       "synthId": 15,
       "id": 191
+    },
+    {
+      "userId": 11,
+      "synthId": 19,
+      "id": 192
+    },
+    {
+      "userId": 11,
+      "synthId": 15,
+      "id": 193
+    },
+    {
+      "userId": 27,
+      "synthId": 19,
+      "id": 194
+    },
+    {
+      "userId": 27,
+      "synthId": 15,
+      "id": 195
+    },
+    {
+      "userId": 27,
+      "synthId": 17,
+      "id": 196
+    },
+    {
+      "userId": 23,
+      "synthId": 2,
+      "id": 197
+    },
+    {
+      "userId": 33,
+      "synthId": 2,
+      "id": 198
+    },
+    {
+      "userId": 33,
+      "synthId": 4,
+      "id": 199
+    },
+    {
+      "userId": 33,
+      "synthId": 18,
+      "id": 200
+    },
+    {
+      "userId": 33,
+      "synthId": 3,
+      "id": 201
+    },
+    {
+      "userId": 33,
+      "synthId": 17,
+      "id": 202
+    },
+    {
+      "userId": 33,
+      "synthId": 1,
+      "id": 203
+    },
+    {
+      "userId": 33,
+      "synthId": 12,
+      "id": 204
+    },
+    {
+      "userId": 33,
+      "synthId": 9,
+      "id": 205
+    },
+    {
+      "userId": 33,
+      "synthId": 22,
+      "id": 206
+    },
+    {
+      "userId": 33,
+      "synthId": 23,
+      "id": 207
     }
   ]
 }

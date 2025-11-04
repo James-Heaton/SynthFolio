@@ -3,12 +3,12 @@
   flex-direction: column;
   align-items: center;
   height: calc(100vh - 4rem); /* Subtract navbar height */
-  margin-top: 8rem; /* Push below fixed navbar */
+  margin-top: 7.5rem; /* Push below fixed navbar */
 }
 
 .collector-cards {
-  background: linear-gradient(-45deg, #0c0c0f, #575b82);
-  border-radius: 20px;
+  background: linear-gradient(-45deg, #3b3b5d, #696e9b);
+  border-radius: 8px;
   /* border: 1px solid #1b1c25; */
   width: 80%;
   height: 49rem;
@@ -29,8 +29,8 @@
   /* border: 1px solid #1b1c25; */
   /* background-color: #F4F1DE; */
   box-shadow: 0px 0px 0px 0px rgba(34, 30, 40, 0);
-  background-color: #2b2d3e;
-  border-radius: 10px;
+  background-color: #7075a3;
+  border-radius: 8px;
   width: 19rem;
   display: flex;
   flex-direction: row;
@@ -44,8 +44,8 @@
 }
 
 .user-card:hover {
-  transform: scale(1.01); /* Grows to 105% of original size */
-  box-shadow: 4px 4px 6px 2px rgba(24, 25, 32, 0.3);
+  transform: scale(1.03); /* Grows to 105% of original size */
+  /* box-shadow: 4px 4px 6px 2px rgba(24, 25, 32, 0.3); */
 }
 
 .user-card-img {
@@ -71,12 +71,13 @@
   color: #ffffff;
   font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
   font-size: x-large;
+  margin-bottom: 1rem;
 }
 
 @media (max-width: 838px) {
   .collectors {
     /* height: calc(100vh - 19rem); */
-    margin-top: 17rem; /* Adjust for taller navbar */
+    margin-top: 0rem; /* Adjust for taller navbar */
     margin-bottom: 15rem;
   }
 

@@ -25,11 +25,16 @@ export const SynthDetail = () => {
   }, [synthId]);
 
   useEffect(() => {
-    const localUser = localStorage.getItem("user");
-    const localUserObject = JSON.parse(localUser);
+  const localUser = localStorage.getItem("user");
+  const localUserObject = JSON.parse(localUser);
+  
+  // Parse the id as an integer
+  if (localUserObject && localUserObject.id) {
+    localUserObject.id = parseInt(localUserObject.id);
+  }
 
-    setCurrentUser(localUserObject);
-  }, []);
+  setCurrentUser(localUserObject);
+}, []);
 
   useEffect(() => {
     getUserSynths().then((userSynthArr) => {
@@ -38,6 +43,10 @@ export const SynthDetail = () => {
   }, []);
 
   const showEditBtn = () => {
+    if (!currentUser.id || !synth.id || !synth.user?.id) {
+      return null;
+    }
+
     if (synth.user?.id === currentUser.id) {
       return (
         // <Link to={`/edit-synth/${synth.id}`} className="synth-edit-btn">
@@ -53,9 +62,13 @@ export const SynthDetail = () => {
 
   const userHasThisSynth = userSynths
     .filter((userSynth) => userSynth.userId === currentUser.id)
-    .filter((userSynth) => userSynth.synthId === synth.id);
+    .filter((userSynth) => userSynth.synthId === parseInt(synthId));
 
   const showCorrectButton = () => {
+    if (!currentUser.id || !synth.id || userSynths.length === 0) {
+      return null;
+    }
+
     if (userHasThisSynth.length > 0) {
       return (
         <div>

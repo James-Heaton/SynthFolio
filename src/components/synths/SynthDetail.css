@@ -3,7 +3,7 @@
   flex-direction: column;
   align-items: center;
   height: calc(100vh - 4rem); /* Subtract navbar height */
-  margin-top: 8rem; /* Push below fixed navbar */
+  margin-top: 7.5rem; /* Push below fixed navbar */
 }
 
 .synth-header {
@@ -11,6 +11,7 @@
   font-family: "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande",
     "Lucida Sans", Arial, sans-serif;
   font-size: x-large;
+  margin-bottom: 1rem;
 }
 
 .synth-details {
@@ -28,8 +29,8 @@
 }
 
 .synth-details-left {
-  background: #575b82;
-  border-radius: 20px 3px 20px 20px;
+  background: #696e9b;
+  border-radius: 8px 1px 8px 8px;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -56,8 +57,8 @@
 }
 
 .synth-info {
-  background: linear-gradient(-45deg, #0c0c0f, #575b82);
-  border-radius: 3px 20px 20px 20px;
+  background: linear-gradient(-45deg, #3b3b5d, #696e9b);
+  border-radius: 1px 8px 8px 8px;
   padding: clamp(2.7rem, 3vw, 4rem); /* Responsive padding */
   margin-top: 1rem;
   /* margin-left: 2rem; */
@@ -72,7 +73,7 @@
 .synth-description {
   /* margin: 1rem; */
   color: #ffffff;
-  background-color: #81B29A;
+  background-color: #7075a3;
   border-radius: 1px 8px 8px 8px;
   padding: 1rem;
   text-align: center;
@@ -93,7 +94,7 @@
 }
 
 .synth-back-btn {
-  background-color: #21212d;
+  background-color: #2b2d3e;
   border: none;
   color: #f4f1de;
   border-radius: 5px;
@@ -114,7 +115,7 @@
 }
 
 .synth-edit-btn {
-  background-color: #3d405b;
+  background-color: #81B29A;
   border: none;
   color: #f4f1de;
   border-radius: 5px;
@@ -162,7 +163,7 @@
 @media (max-width: 838px) {
   .synth-details-whole {
     height: calc(100vh - 19rem); /* Adjust for taller navbar */
-    margin-top: 17rem; /* Adjust for taller navbar */
+    margin-top: 0rem; /* Adjust for taller navbar */
   }
 
   .synth-details {
@@ -171,12 +172,12 @@
   }
 
     .synth-details-left {
-        border-radius: 20px;
+        border-radius: 8px;
     }
 
     .synth-info {
         margin-top: 0rem;
-        border-radius: 20px;
+        border-radius: 8px;
         padding: clamp(3rem, 3vw, 4rem);
     }
 }
