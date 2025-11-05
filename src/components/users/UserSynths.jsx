@@ -21,6 +21,14 @@ export const UserSynths = () => {
     });
   }, []);
 
+  // useEffect(() => {
+  //   getUserSynths().then((userSynthsArr) => {
+  //     console.log("Raw userSynths data:", userSynthsArr);
+  //     console.log("First item:", userSynthsArr[0]);
+  //     setUserSynths(userSynthsArr);
+  //   });
+  // }, []);
+
   const thisUsersSynths = userSynths.filter((userSynth) => userSynth.user?.id === user.id)
 
   if (thisUsersSynths.length > 0 ) {
@@ -78,6 +86,14 @@ export const UserHomeSynths = () => {
       setUserSynths(userSynthsArr);
     });
   }, []);
+
+  // useEffect(() => {
+  //   getUserSynths().then((userSynthsArr) => {
+  //     console.log("Raw userSynths data:", userSynthsArr);
+  //     console.log("First item:", userSynthsArr[0]);
+  //     setUserSynths(userSynthsArr);
+  //   });
+  // }, []);
 
   const thisUsersSynths = userSynths.filter((userSynth) => userSynth.user?.id === user.id)
 

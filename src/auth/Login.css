@@ -1,10 +1,11 @@
 .new-landing-whole {
   justify-self: center;
-  background: linear-gradient(-45deg, #0c0c0f, #575b82);
-  border-radius: 15px;
+  /* background: linear-gradient(-45deg, #0c0c0f, #575b82); */
+  background: linear-gradient(-45deg, #3b3b5d, #696e9b);
+  border-radius: 8px;
   width: clamp(20rem, 80vw, 30rem);
   height: 52rem;
-  margin-top: 6rem;
+  margin-top: 7rem;
 }
 
 .new-landing {
@@ -19,7 +20,7 @@
 }
 
 .new-header {
-  font-size: clamp(1.32rem, 4vw, 1.7rem);
+  font-size: 1.8rem;
 }
 
 .new-catchphrase {
@@ -40,7 +41,7 @@
 .line {
   width: 80%;
   margin: 3rem auto 0;
-  border-bottom: 1px solid #575b82;
+  border-bottom: 1px solid #2b2d3e;
   margin-top: 3rem;
 }
 
@@ -126,13 +127,13 @@
   margin-bottom: 2rem;
   background-color: #2b2d3e;
   border: 1px solid transparent;
-  border-radius: 10px;
+  border-radius: 5px;
   color: #ffffff;
   transition: 0.3s ease;
 }
 
 form.new-form-login input::placeholder {
-  color: #9497b1;
+  color: #6e7187;
   font-family: "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande",
     "Lucida Sans", Arial, sans-serif;
   font-size: 0.9rem;
@@ -140,7 +141,7 @@ form.new-form-login input::placeholder {
 }
 
 .new-form-login select:invalid {
-  color: #9497b1;
+  color: #6e7187;
   font-family: "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande",
     "Lucida Sans", Arial, sans-serif;
   font-size: 0.9rem;
@@ -149,12 +150,18 @@ form.new-form-login input::placeholder {
 
 .new-form-login input:focus {
   outline: none;
-  border: 1px solid #9497b1;
+  border: 1px solid #6e7187;
   box-shadow: none;
 }
 
 .new-form-login input:hover {
   outline: none;
-  border: 1px solid #575b82;
+  border: 1px solid #6e7187;
   box-shadow: none;
+}
+
+@media (max-width: 838px) {
+  .new-landing-whole {
+    margin-top: 1.2rem;
+  }
 }

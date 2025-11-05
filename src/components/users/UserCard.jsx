@@ -3,7 +3,7 @@ import { getUsers } from "../../services/userService";
 import { Link } from "react-router-dom";
 
 export const UserCard = () => {
-  const currentUserId = JSON.parse(localStorage.getItem("user"))?.id;
+  const currentUserId = parseInt(JSON.parse(localStorage.getItem("user"))?.id);
   const [users, setUsers] = useState([]);
 
   useEffect(() => {

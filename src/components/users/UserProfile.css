@@ -2,7 +2,7 @@
   display: flex;
   flex-direction: row;
   height: calc(100vh - 4rem); /* Subtract navbar height */
-  margin-top: 6.5rem; /* Push below fixed navbar */
+  margin-top: 7rem;
   justify-content: space-around;
 }
 
@@ -11,15 +11,15 @@
   display: flex;
   flex-direction: column;
   align-items: center;
-  padding-top: 1.5rem;
+  padding-top: 0.5rem;
 }
 
 .user-synths {
-  background: linear-gradient(-45deg, #0c0c0f, #575b82);
-  border-radius: 3px 20px 20px 20px;
+  background: linear-gradient(-45deg, #24243f, #696e9b);
+  border-radius: 1px 8px 8px 8px;
   /* border: 1px solid #1b1c25; */
   width: 80%;
-  height: 40rem;
+  max-height: 49rem;
   display: flex;
   flex-direction: row;
   flex-wrap: wrap;
@@ -36,8 +36,8 @@
 .user-info-block {
   display: flex;
   flex-direction: column;
-  border-radius: 20px 3px 20px 20px;
-  background-color: #575b82;
+  border-radius: 8px 1px 8px 8px;
+  background-color: #696e9b;
   /* background-color: #3D405B; */
   /* background: linear-gradient(-45deg, #81B29A, #3D405B); */
   height: fit-content;
@@ -159,6 +159,7 @@
   color: #ffffff;
   font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
   font-size: x-large;
+  margin-bottom: 1rem;
 }
 
 
@@ -170,25 +171,26 @@
 
 @media (max-width: 838px) {
   .user-profile {
-    height: calc(100vh - 19rem); /* Adjust for taller navbar */
-    margin-top: 15rem; /* Adjust for taller navbar */
+    height: calc(100vh - 19rem);
+    margin-top: -3rem;
     flex-direction: column; /* Stack vertically on small screens */
     align-items: center;
   }
   .user-info-block {
     height: fit-content;
-    margin-top: 2rem;
+    /* margin-top: 2rem; */
     margin-left: 1rem;
     margin-right: 1rem;
+    margin-bottom: 2rem;
     width: 14rem;
-    border-radius: 20px;
+    border-radius: 8px;
   }
 
   .user-synths {
     height: auto;
     overflow-y: visible;
     text-align: center;
-    border-radius: 20px;
+    border-radius: 8px;
   }
 
   .user-info-img {
@@ -198,8 +200,6 @@
   }
 
   .no-synths-msg {
-    height: calc(100vh - 19rem); /* Adjust for taller navbar */
-    margin-top: 3rem; /* Adjust for taller navbar */
     margin-left: 1rem;
     margin-right: 1rem;
     font-size: medium;

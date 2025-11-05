@@ -5,22 +5,67 @@
   right: 0;
   z-index: 1000;
   display: flex;
-  flex-direction: row;
-  flex-wrap: nowrap;
-  /* margin-top: 1rem; */
-  margin-bottom: 1rem;
+  flex-direction: row; /* Changed from column */
+  align-items: center; /* Add this */
   width: 100%;
   padding: 0.5rem;
-  justify-content: space-around;
-  /* border-bottom: 1px solid #1b1c25; */
-  justify-self: center;
   background-color: #2b2d3e;
-  /* box-shadow: 2px 2px 25px 2px #787b8c; */
   box-shadow: 4px 1px 20px 3px #181920;
   text-decoration: none;
   color: #ffffff;
   font-family: "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande",
     "Lucida Sans", Arial, sans-serif;
+}
+
+.navbar-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: auto; /* Changed from 100% */
+}
+
+.navbar-menu {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  justify-content: space-around;
+  align-items: center;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  width: 100%;
+}
+
+.burger-menu {
+  display: none;
+  flex-direction: column;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0.5rem;
+  gap: 4px;
+  margin-right: 1rem;
+}
+
+.burger-menu span {
+  display: block;
+  width: 25px;
+  height: 3px;
+  background-color: #ffffff;
+  transition: all 0.3s ease;
+  border-radius: 3px;
+}
+
+.burger-menu.open span:nth-child(1) {
+  transform: rotate(45deg) translate(5px, 5px);
+}
+
+.burger-menu.open span:nth-child(2) {
+  opacity: 0;
+}
+
+.burger-menu.open span:nth-child(3) {
+  transform: rotate(-45deg) translate(5px, -5px);
 }
 
 .navbar a {
@@ -32,31 +77,26 @@
 }
 
 .nav-item a {
-  /* Additional styling for nav item links */
   padding: 0.5rem 1rem;
-  /* margin-top: 2rem; */
   border-radius: 5px;
-  transition: background-color 0.3s ease;
+  transition: background-color 0.5s ease;
 }
 
 .nav-item a:hover {
-  background-color: rgba(255, 255, 255, 0.1);
+  background-color: #696e9b;
 }
 
 .nav-item {
   font-size: clamp(0.8rem, 2.5vw, 1rem);
-  /* min: 0.8rem, preferred: 2.5% of viewport width, max: 1.2rem */
   margin: 0;
   padding: 0.5rem;
-  padding-top: 1.3rem;
+  padding-top: 0.7rem;
 }
 
 .site-name {
   font-size: 1.5rem;
-  /* min: 0.8rem, preferred: 2.5% of viewport width, max: 1.2rem */
-  margin: 0;
+  margin-left: 3rem;
   padding: 0.5rem;
-  padding-top: 0.9rem;
 }
 
 .logout-nav {
@@ -77,7 +117,7 @@
 }
 
 .nav-user-img:hover {
-  transform: scale(1.03);
+  transform: scale(1.05);
 }
 
 .nav-logout-btn {
@@ -86,7 +126,6 @@
   color: #f4f1de;
   border-radius: 5px;
   padding: 0.25rem 0.5rem 0.25rem 0.5rem;
-  /* box-shadow: 1px 1px 5px 1px #d5d3c2; */
   transition: background-color 0.3s ease;
   font-family: "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande",
     "Lucida Sans", Arial, sans-serif;
@@ -105,23 +144,48 @@
 /* Tablet and smaller */
 @media (max-width: 838px) {
   .navbar {
+    flex-direction: column; /* Add this */
+  }
+
+  .navbar-header {
+    width: 100%; /* Add this */
+  }
+
+  .burger-menu {
+    display: flex;
+  }
+
+  .navbar-menu {
     flex-direction: column;
-    align-items: stretch; /* Full width items */
-    gap: 0.5rem; /* Space between items */
+    align-items: stretch;
+    gap: 0.5rem;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease;
+  }
+
+  .navbar-menu.open {
+    max-height: 500px;
+    margin-top: 1rem;
   }
 
   .logout-nav {
-    order: -1; /* Moves to the beginning */
+    order: -1;
+    justify-content: left;
+    margin-left: 1rem;
+    margin-bottom: 1rem;
   }
 
   .nav-item {
     padding-top: 0rem;
+    text-align: left;
+    margin-left: -0.5rem;
   }
 
   .site-name {
     padding-top: 0rem;
-    font-size: 1rem;
-    margin: 0;
-    padding: 0.5rem 1.5rem;
+    font-size: 1.5rem;
+    margin-left: 0.5rem;
+    padding: 0.5rem;
   }
 }

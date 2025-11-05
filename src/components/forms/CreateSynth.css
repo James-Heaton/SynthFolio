@@ -12,7 +12,7 @@
 .signup-line {
   width: 80%;
   margin: 3rem auto 0;
-  border-bottom: 1px solid #575b82;
+  border-bottom: 1px solid #6e7187;
   margin-top: 1rem;
   margin-bottom: 2.5rem;
 }
@@ -49,8 +49,8 @@
 
 .create-synth-form {
   display: flex;
-  background: linear-gradient(-45deg, #0c0c0f, #575b82);
-  border-radius: 20px;
+  background: linear-gradient(-45deg, #3b3b5d, #696e9b);
+  border-radius: 8px;
   height: 46rem;
   justify-self: center;
   margin-top: 2rem;
@@ -81,21 +81,21 @@
   margin-bottom: 1rem;
   background-color: #2b2d3e;
   border: 1px solid transparent;
-  border-radius: 10px;
+  border-radius: 5px;
   color: #ffffff;
   transition: 0.3s ease;
 }
 
 .create-synth-fields input::placeholder,
 .create-synth-fields textarea::placeholder {
-  color: #9497b1;
+  color: #6e7187;
   font-family: "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande", "Lucida Sans", Arial, sans-serif;
   font-size: 0.9rem;
   opacity: 1;
 }
 
 .create-synth-fields select:invalid {
-  color: #9497b1;
+  color: #6e7187;
   font-family: "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande", "Lucida Sans", Arial, sans-serif;
   font-size: 0.9rem;
   opacity: 1
@@ -105,7 +105,7 @@
 .create-synth-fields textarea:focus,
 .create-synth-fields select:focus {
   outline: none;
-  border: 1px solid #9497b1;
+  border: 1px solid #6e7187;;
   box-shadow: none;
 }
 
@@ -113,7 +113,7 @@
 .create-synth-fields textarea:hover,
 .create-synth-fields select:hover {
   outline: none;
-  border: 1px solid #575b82;
+  border: 1px solid #6e7187;;
   box-shadow: none;
 }
 
@@ -124,6 +124,6 @@ textarea {
 @media (max-width: 838px) {
   .create-synth {
     height: calc(100vh - 5rem); /* Adjust for taller navbar */
-    margin-top: 17rem; /* Adjust for taller navbar */
+    margin-top: 1.5rem; /* Adjust for taller navbar */
   }
 }
